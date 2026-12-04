@@ -32,10 +32,10 @@
 
         symnum {
             bindings = <
-  &kp N1     &kp N2  &kp N3  &kp N4    &kp N5                          &kp N6         &kp N7      &kp N8     &kp N9    &kp N0
-  &kp SQT    &none   &none   &none     &kp EQUAL                       &kp COLON      &sk RGUI    &sk RSHFT  &sk RALT  &sk RCTRL
-  &kp GRAVE  &none   &none   &none     &kp BSLH                        &kp BACKSPACE  &kp DELETE  &kp COMMA  &kp DOT   &kp FSLH
-                             &kp LBKT  &kp RBKT   &kp MINUS    &trans  &trans         &mo 4
+  &kp N1     &kp N2          &kp N3     &kp N4           &kp N5                          &kp N6         &kp N7      &kp N8     &kp N9    &kp N0
+  &kp SQT    &kp LBKT        &kp MINUS  &kp RBKT         &kp EQUAL                       &kp COLON      &sk RGUI    &sk RSHFT  &sk RALT  &sk RCTRL
+  &kp GRAVE  &kp LEFT_BRACE  &kp UNDER  &kp RIGHT_BRACE  &kp BSLH                        &kp BACKSPACE  &kp DELETE  &kp COMMA  &kp DOT   &kp FSLH
+                                        &kp LBKT         &kp RBKT   &kp MINUS    &trans  &trans         &mo 4
             >;
 
             label = "symnum";
