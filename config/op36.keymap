@@ -65,9 +65,9 @@
 
         scroll {
             bindings = <
-  &none      &none     &none      &none     &none                    &kp INS        &none          &none        &none    &none
-  &sk LCTRL  &sk LALT  &sk LSHFT  &sk LGUI  &kp ESC                  &kp HOME       &kp PAGE_DOWN  &kp PAGE_UP  &kp END  &none
-  &none      &none     &none      &none     &none                    &kp BACKSPACE  &kp DELETE     &none        &none    &none
+  &none      &none     &none      &none     &none                    &kp INS        &kp LC(LS(TAB))  &kp LC(TAB)  &none    &none
+  &sk LCTRL  &sk LALT  &sk LSHFT  &sk LGUI  &kp ESC                  &kp HOME       &kp PAGE_DOWN    &kp PAGE_UP  &kp END  &none
+  &none      &none     &none      &none     &none                    &kp BACKSPACE  &kp DELETE       &none        &none    &none
                                   &none     &none    &none    &none  &none          &none
             >;
         };
