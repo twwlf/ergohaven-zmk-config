@@ -20,25 +20,25 @@
             >;
         };
 
-        nav {
-            display-name = "nav";
+        navnum {
+            display-name = "navnum";
             bindings = <
-  &none         &kp LC(LS(TAB))  &kp LC(TAB)  &none     &kp LC(SPACE)                      &kp HOME        &kp PG_DN   &kp PG_UP  &kp END          &kp INS
-  &sk LCTRL     &sk LALT         &sk LSHFT    &sk LGUI  &kp ESC                            &kp LEFT_ARROW  &kp DOWN    &kp UP     &kp RIGHT_ARROW  &trans
-  &out OUT_TOG  &none            &none        &none     &kp LG(SPACE)                      &kp BACKSPACE   &kp DELETE  &trans     &trans           &trans
-                                              &mo 3     &trans         &none    &kp ENTER  &kp LC(SPACE)   &kp TAB
+  &kp N1     &kp N2    &kp N3     &kp N4    &kp N5                             &kp N6          &kp N7      &kp N8  &kp N9           &kp N0
+  &sk LCTRL  &sk LALT  &sk LSHFT  &sk LGUI  &kp ESC                            &kp LEFT_ARROW  &kp DOWN    &kp UP  &kp RIGHT_ARROW  &trans
+  &mo 5      &none     &none      &none     &kp LG(SPACE)                      &kp BACKSPACE   &kp DELETE  &trans  &trans           &trans
+                                  &mo 3     &trans         &none    &kp ENTER  &kp LC(SPACE)   &kp TAB
             >;
         };
 
-        num {
+        symnum {
             bindings = <
-  &kp LBKT   &kp N7  &kp N8  &kp N9  &kp RBKT                        &none      &none     &none      &none     &none
-  &kp SQT    &kp N4  &kp N5  &kp N6  &kp EQUAL                       &kp COLON  &sk RGUI  &sk RSHFT  &sk RALT  &sk RCTRL
-  &kp GRAVE  &kp N1  &kp N2  &kp N3  &kp BSLH                        &none      &none     &trans     &trans    &trans
-                             &kp N9  &kp N0     &kp MINUS    &trans  &trans     &mo 4
+  &kp N1     &kp N2  &kp N3  &kp N4    &kp N5                          &kp N6         &kp N7    &kp N8     &kp N9    &kp N0
+  &kp SQT    &none   &none   &none     &kp EQUAL                       &kp COLON      &sk RGUI  &sk RSHFT  &sk RALT  &sk RCTRL
+  &kp GRAVE  &none   &none   &none     &kp BSLH                        &kp BACKSPACE  &none     &trans     &trans    &trans
+                             &kp LBKT  &kp RBKT   &kp MINUS    &trans  &trans         &mo 4
             >;
 
-            label = "num";
+            label = "symnum";
         };
 
         media {
@@ -54,13 +54,22 @@
 
         fun {
             bindings = <
-  &kp F12  &kp F7  &kp F8  &kp F9  &kp PRINTSCREEN                  &none  &none     &none      &none     &none
-  &kp F11  &kp F4  &kp F5  &kp F6  &studio_unlock                   &none  &sk RGUI  &sk RSHFT  &sk RALT  &sk RCTRL
-  &kp F10  &kp F1  &kp F2  &kp F3  &kp PAUSE_BREAK                  &none  &none     &none      &none     &none
-                           &none   &none            &none    &none  &none  &none
+  &kp F1     &kp F2    &kp F3     &kp F4    &kp F5                           &kp F6  &kp F7    &kp F8     &kp F9    &kp F10
+  &sk LCTRL  &sk LALT  &sk LSHFT  &sk LGUI  &studio_unlock                   &none   &sk RGUI  &sk RSHFT  &sk RALT  &sk RCTRL
+  &none      &none     &none      &none     &kp PAUSE_BREAK                  &none   &none     &none      &none     &none
+                                  &kp F11   &kp F12          &none    &none  &none   &none
             >;
 
             label = "fun";
+        };
+
+        scroll {
+            bindings = <
+  &none      &none     &none      &none     &none                    &kp INS        &none          &none        &none    &none
+  &sk LCTRL  &sk LALT  &sk LSHFT  &sk LGUI  &kp ESC                  &kp HOME       &kp PAGE_DOWN  &kp PAGE_UP  &kp END  &none
+  &none      &none     &none      &none     &none                    &kp BACKSPACE  &kp DELETE     &none        &none    &none
+                                  &none     &none    &none    &none  &none          &none
+            >;
         };
     };
 };
